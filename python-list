@@ -1,0 +1,5 @@
+plateformes_sociales = ["Facebook", "Instagram", "Snapchat", "Twitter"]
+print(plateformes_sociales[0])
+print (len(plateformes_sociales))
+plateformes_sociales.remove("Snapchat")
+print(plateformes_sociales)
